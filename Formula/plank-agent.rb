@@ -1,8 +1,8 @@
 class PlankAgent < Formula
   desc "Interactive coding agent with a terminal REPL (Rust port of ds4)"
   homepage "https://github.com/aovestdipaperino/plank"
-  url "https://github.com/aovestdipaperino/plank/archive/refs/tags/v7.0.0.tar.gz"
-  sha256 "9a7cfb65bd4c5021156f9ddb380b51320154285263bc7fdf3d6e4bea5fce7fc9"
+  url "https://github.com/aovestdipaperino/plank/archive/refs/tags/v7.1.0.tar.gz"
+  sha256 "e83a8847c8482ef79591918d8911b23f0b18274a0c39035adeef9ea0dabd1ec1"
   license "MIT"
 
   depends_on :macos
@@ -13,8 +13,8 @@ class PlankAgent < Formula
   depends_on "rust" => :build
 
   bottle do
-    root_url "https://github.com/aovestdipaperino/plank/releases/download/v7.0.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "15417c011f36076e06847569217529e53e67d319ab882cdd0fdc8ac1543bfa25"
+    root_url "https://github.com/aovestdipaperino/plank/releases/download/v7.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "5fced933c430427be4309dbd463b78dfe82ac3fa2afb0220805326579a57e438"
   end
 
   def install
