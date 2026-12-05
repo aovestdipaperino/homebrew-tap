@@ -1,8 +1,8 @@
 class PlankAgentBeta < Formula
   desc "Interactive coding agent with a terminal REPL (beta channel)"
   homepage "https://github.com/aovestdipaperino/plank"
-  url "https://github.com/aovestdipaperino/plank/archive/refs/tags/v7.1.1.tar.gz"
-  sha256 "f858f71772543194bd8dabf57bea8f6aa6c70dee8d31c1c6ce454cdd46c6da28"
+  url "https://github.com/aovestdipaperino/plank/archive/refs/tags/v7.1.2.tar.gz"
+  sha256 "dbf4d69e8d031107e70707a181af9120b6abf97d5a656f04e8b70c74ad1cdb8d"
   license "MIT"
 
   depends_on :macos
@@ -13,8 +13,8 @@ class PlankAgentBeta < Formula
   depends_on "rust" => :build
 
   bottle do
-    root_url "https://github.com/aovestdipaperino/plank/releases/download/v7.1.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "1656b6a3e6d32b099e1faec23fb0e65c6ea367dcf9a3582d3f50070c93154cbe"
+    root_url "https://github.com/aovestdipaperino/plank/releases/download/v7.1.2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6e82ceaad2b8c37906c8ce840738e44388f1443e58e836093eecd77bfe4e76ce"
   end
   conflicts_with "plank-agent", because: "both install a plank binary"
   def install
